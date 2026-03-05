@@ -1,1 +1,2 @@
-# 3-task-foundation
+# introduction 
+< img src="./diagrams/image.png" width="800" height="500"> 
